@@ -60,6 +60,20 @@ sites:
     id: deluxehomes
     type: globalping
     location: sofia
+  - name: Muniche
+    url: https://muniche.bg
+    method: GET
+    maxResponseTime: 15000
+    id: muniche
+    type: globalping
+    location: sofia
+  - name: Felice
+    url: https://felice.bg
+    method: GET
+    maxResponseTime: 15000
+    id: felice
+    type: globalping
+    location: sofia
   # - name: propertyexpertbg
   #   url: https://propertyexpertbg.com
   #   method: GET
